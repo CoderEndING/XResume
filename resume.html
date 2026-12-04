@@ -137,9 +137,7 @@
                                 <li><p class="proj-brief"><strong>项目简述：</strong>为国网新一代物联电能表扩展模组设计开发专用 RTOS，采用"操作系统 + 应用服务与管理 + APP"分层软件架构，基于国产 RT-Thread 内核定制开发，实现硬件抽象化、系统组件标准化与动态 APP 加载机制，支持 <strong>ARM 与 RISC-V 双平台</strong>。</p></li>
                                 <li>基于锐能微 RISC-V 双核 MCU（含 AI-MCU NPU）芯片，完成 RT-Thread 操作系统的移植与 BSP 开发，涵盖 CPU 架构适配、板级启动、双核共享外设中断路由、核间通信机制以及分核编译与链接管理；</li>
                                 <li>参考 Zephyr 设备树机制构建设备树生成工具链，构建 Basic / Mid OS / 应用三级解耦的分层驱动体系，完成 GPIO、UART、I2C、SPI、RTC、KBI、NorFlash、EEPROM、EASM 等<strong>多类外设驱动</strong>开发，同一套设备树可跨 RT-Thread、Zephyr 及裸机框架复用，并支持双核共享外设的静态所有权划分；</li>
-                                <li>负责 MSH 控制台、ULOG 日志组件、YMODEM 文件传输协议、FlashDB 数据库以及 LittleFS 文件系统等 RT-Thread 组件的移植与功能增强；</li>
-                                <li>基于 LittleFS 开发主机与板端文件系统测试套件，支持 LittleFS 与 POSIX 接口测试；</li>
-                                <li>开发支持 RISC-V/ARM 双架构的多 APP 动态加载框架，实现 DL/T698 协议路由与 APDU 进程间通信，设计系统平台启动编排与资源注册事务机制；</li>
+                                <li>负责 MSH 控制台、ULOG 日志组件、YMODEM 文件传输协议、FlashDB 数据库以及 LittleFS 文件系统等 RT-Thread 组件的移植与功能增强；基于 LittleFS 开发主机与板端文件系统测试套件，支持 LittleFS 与 POSIX 接口测试；开发支持 RISC-V/ARM 双架构的多 APP 动态加载框架，实现 DL/T698 协议路由与 APDU 进程间通信，设计系统平台启动编排与资源注册事务机制；</li>
                                 <li>搭建完整的操作系统开发环境，支持 NucleiStudio 与 VSCode 双工程方案，主导 VSCode 开发工具链建设，编写规范统一的 Makefile 脚本与辅助插件，实现编译、下载、调试一体化流程；</li>
                                 <li>自行完成 Cortex-M 系列芯片平台的操作系统移植（小华半导体 HC32F4Ax、兆易创新 GD32H75x 等）、外设驱动开发与单元测试，验证 ARM 平台软件的可复用性与兼容性；参与编写物联表扩展模组操作系统设计文档、驱动接口说明、移植指南等文档，并提供技术支持。</li>
                             </ul>
