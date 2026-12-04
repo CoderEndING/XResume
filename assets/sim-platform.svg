@@ -1,0 +1,272 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1420" height="1000" viewBox="0 0 1420 1000" role="img" aria-labelledby="sim-title">
+  <title id="sim-title">国网虚拟表仿真平台界面示意</title>
+  <defs>
+    <linearGradient id="desk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e6e5df"/>
+      <stop offset="1" stop-color="#c9c8c1"/>
+    </linearGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4d7799"/>
+      <stop offset="1" stop-color="#2f5375"/>
+    </linearGradient>
+    <linearGradient id="btn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fefdfb"/>
+      <stop offset="1" stop-color="#e6e5df"/>
+    </linearGradient>
+    <filter id="sh" x="-6%" y="-9%" width="112%" height="120%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12"/>
+      <feOffset dy="12" result="o"/>
+      <feFlood flood-color="#242723" flood-opacity="0.32"/>
+      <feComposite in2="o" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="win"><rect x="60" y="56" width="1300" height="888" rx="7"/></clipPath>
+  </defs>
+  <style>
+    text{font-family:Tahoma,"Microsoft YaHei UI","Microsoft YaHei","PingFang SC","Hiragino Sans GB","Noto Sans SC","Noto Sans CJK SC","Helvetica Neue",Arial,sans-serif;fill:#2a2c28}
+    .m{font-family:Consolas,"SF Mono",Menlo,"Courier New",monospace}
+    .cap{font-size:22px;fill:#fff}
+    .menu{font-size:20px;fill:#2f312d}
+    .tb{font-size:20px;fill:#2f312d}
+    .grp{font-size:18px;fill:#4c4f47}
+    .th{font-size:18px;fill:#55584f}
+    .lab{font-size:20px;fill:#3a3c37}
+    .num{font-size:22px;fill:#151713}
+    .ed{font-size:20px;fill:#151713}
+    .log{font-size:16px;fill:#2f312d}
+    .st{font-size:18px;fill:#3f423b}
+    .dim{font-size:17px;fill:#6c6f66}
+    .bt{font-size:20px;fill:#23251f}
+    .tag{font-size:20px;fill:#63665e;letter-spacing:3px}
+  </style>
+
+  <!-- 桌面背景与窗口外框 -->
+  <rect width="1420" height="1000" fill="url(#desk)"/>
+  <rect x="60" y="56" width="1300" height="888" rx="7" fill="#f3f2ee" filter="url(#sh)"/>
+  <g clip-path="url(#win)">
+    <rect x="60" y="56" width="1300" height="50" fill="url(#cap)"/>
+    <rect x="60" y="106" width="1300" height="38" fill="#f7f6f2"/>
+    <rect x="60" y="144" width="1300" height="64" fill="#ecebe6"/>
+    <rect x="60" y="207" width="1300" height="1" fill="#d3d1c9"/>
+    <rect x="60" y="208" width="1300" height="698" fill="#f3f2ee"/>
+    <rect x="60" y="905" width="1300" height="1" fill="#cfcdc5"/>
+    <rect x="60" y="906" width="1300" height="38" fill="#e8e7e1"/>
+  </g>
+
+  <!-- 标题栏 -->
+  <rect x="78" y="67" width="28" height="28" rx="6" fill="#e8b449"/>
+  <polygon points="94,71 86,83 91,83 89,91 98,79 93,79" fill="#2f5375"/>
+  <text x="118" y="88" class="cap">国网虚拟表仿真平台<tspan fill-opacity=".72"> — RN830x 计量芯片 · 三相四线</tspan></text>
+  <line x1="1221" y1="80" x2="1237" y2="80" stroke="#fff" stroke-width="2"/>
+  <rect x="1269" y="73" width="14" height="14" fill="none" stroke="#fff" stroke-width="2"/>
+  <path d="M1322 73l14 14M1336 73l-14 14" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- 菜单栏 -->
+  <text x="82" y="132" class="menu">文件(F)</text>
+  <text x="160" y="132" class="menu">仿真(S)</text>
+  <text x="238" y="132" class="menu">台体(T)</text>
+  <text x="316" y="132" class="menu">串口(C)</text>
+  <text x="394" y="132" class="menu">测试(A)</text>
+  <text x="472" y="132" class="menu">工具(U)</text>
+  <text x="550" y="132" class="menu">帮助(H)</text>
+
+  <!-- 工具栏 -->
+  <polygon points="82,166 82,186 99,176" fill="#3f9a4b"/>
+  <text x="108" y="184" class="tb">启动</text>
+  <rect x="172" y="166" width="18" height="18" fill="#b5473a"/>
+  <text x="198" y="184" class="tb">停止</text>
+  <path d="M261 176a10 10 0 1 1 4 8" fill="none" stroke="#3a76b5" stroke-width="3.4" stroke-linecap="round"/>
+  <polygon points="260,180 268,180 262,188" fill="#3a76b5"/>
+  <text x="288" y="184" class="tb">复位</text>
+  <line x1="352" y1="158" x2="352" y2="194" stroke="#d0cec6"/>
+  <path d="M382 167a11 11 0 1 0 12 0" fill="none" stroke="#b5473a" stroke-width="3.2" stroke-linecap="round"/>
+  <line x1="388" y1="161" x2="388" y2="173" stroke="#b5473a" stroke-width="3.2" stroke-linecap="round"/>
+  <text x="404" y="184" class="tb">仿真掉电</text>
+  <circle cx="513" cy="176" r="10" fill="none" stroke="#6b6e66" stroke-width="3"/>
+  <line x1="506" y1="169" x2="520" y2="183" stroke="#6b6e66" stroke-width="3" stroke-linecap="round"/>
+  <text x="532" y="184" class="tb">台体关源</text>
+  <line x1="648" y1="160" x2="648" y2="184" stroke="#3a76b5" stroke-width="3.2" stroke-linecap="round"/>
+  <polygon points="639,176 657,176 648,187" fill="#3a76b5"/>
+  <text x="668" y="184" class="tb">下发参数</text>
+  <line x1="778" y1="158" x2="778" y2="194" stroke="#d0cec6"/>
+  <rect x="804" y="163" width="20" height="26" rx="2" fill="none" stroke="#7a7d73" stroke-width="2"/>
+  <path d="M808 171h12M808 178h12M808 185h7" fill="none" stroke="#7a7d73" stroke-width="2" stroke-linecap="round"/>
+  <text x="834" y="184" class="tb">通信日志</text>
+  <g fill="#6b6e66">
+    <circle cx="946" cy="176" r="9"/>
+    <rect x="943.25" y="158.5" width="5.5" height="9" rx="1"/>
+    <rect x="943.25" y="158.5" width="5.5" height="9" rx="1" transform="rotate(45 946 176)"/>
+    <rect x="943.25" y="158.5" width="5.5" height="9" rx="1" transform="rotate(90 946 176)"/>
+    <rect x="943.25" y="158.5" width="5.5" height="9" rx="1" transform="rotate(135 946 176)"/>
+    <rect x="943.25" y="158.5" width="5.5" height="9" rx="1" transform="rotate(180 946 176)"/>
+    <rect x="943.25" y="158.5" width="5.5" height="9" rx="1" transform="rotate(225 946 176)"/>
+    <rect x="943.25" y="158.5" width="5.5" height="9" rx="1" transform="rotate(270 946 176)"/>
+    <rect x="943.25" y="158.5" width="5.5" height="9" rx="1" transform="rotate(315 946 176)"/>
+  </g>
+  <circle cx="946" cy="176" r="3.6" fill="#ecebe6"/>
+  <text x="968" y="184" class="tb">系统设置</text>
+  <rect x="1088" y="158" width="256" height="36" rx="3" fill="#fff" stroke="#b9b7ae"/>
+  <text x="1102" y="183" class="st">计量芯片：RN830x 三相</text>
+  <polygon points="1322,172 1334,172 1328,179" fill="#55584f"/>
+
+  <!-- 左：实时电参 -->
+  <rect x="80" y="224" width="560" height="290" rx="3" fill="#faf9f6" stroke="#c8c6bd"/>
+  <rect x="92" y="213" width="232" height="22" fill="#f3f2ee"/>
+  <text x="100" y="230" class="grp">实时电参（模拟计量芯片）</text>
+  <rect x="96" y="248" width="528" height="34" fill="#e9e8e2"/>
+  <text x="400" y="272" text-anchor="end" class="th">A 相</text>
+  <text x="514" y="272" text-anchor="end" class="th">B 相</text>
+  <text x="612" y="272" text-anchor="end" class="th">C 相</text>
+  <rect x="96" y="322" width="528" height="40" fill="#f4f3ee"/>
+  <rect x="96" y="402" width="528" height="40" fill="#f4f3ee"/>
+  <text x="104" y="309" class="lab">电压 U（V）</text>
+  <text x="400" y="309" text-anchor="end" class="m num">220.14</text>
+  <text x="514" y="309" text-anchor="end" class="m num">219.87</text>
+  <text x="612" y="309" text-anchor="end" class="m num">220.31</text>
+  <text x="104" y="349" class="lab">电流 I（A）</text>
+  <text x="400" y="349" text-anchor="end" class="m num">4.9982</text>
+  <text x="514" y="349" text-anchor="end" class="m num">5.0013</text>
+  <text x="612" y="349" text-anchor="end" class="m num">4.9976</text>
+  <text x="104" y="389" class="lab">有功 P（kW）</text>
+  <text x="400" y="389" text-anchor="end" class="m num">1.0998</text>
+  <text x="514" y="389" text-anchor="end" class="m num">1.1012</text>
+  <text x="612" y="389" text-anchor="end" class="m num">1.0987</text>
+  <text x="104" y="429" class="lab">无功 Q（kvar）</text>
+  <text x="400" y="429" text-anchor="end" class="m num">0.0041</text>
+  <text x="514" y="429" text-anchor="end" class="m num">0.0042</text>
+  <text x="612" y="429" text-anchor="end" class="m num">0.0041</text>
+  <line x1="96" y1="446" x2="624" y2="446" stroke="#dcdad2"/>
+  <text x="104" y="490" class="lab">合计</text>
+  <text x="196" y="476" class="m num">P 3.2997 kW</text>
+  <text x="400" y="476" class="m num">Q 0.0124 kvar</text>
+  <text x="196" y="504" class="m num">S 3.2997 kVA</text>
+  <text x="400" y="504" class="m num">f 49.998 Hz</text>
+
+  <!-- 左：台体激励 -->
+  <rect x="80" y="532" width="560" height="184" rx="3" fill="#faf9f6" stroke="#c8c6bd"/>
+  <rect x="92" y="521" width="208" height="22" fill="#f3f2ee"/>
+  <text x="100" y="538" class="grp">台体激励（UDP 命令）</text>
+  <text x="100" y="572" class="lab">三相电压</text>
+  <rect x="192" y="548" width="134" height="36" rx="2" fill="#fff" stroke="#b9b7ae"/>
+  <text x="316" y="572" text-anchor="end" class="m ed">220.00</text>
+  <text x="332" y="572" class="dim">V</text>
+  <text x="372" y="572" class="lab">三相电流</text>
+  <rect x="464" y="548" width="116" height="36" rx="2" fill="#fff" stroke="#b9b7ae"/>
+  <text x="570" y="572" text-anchor="end" class="m ed">5.000</text>
+  <text x="588" y="572" class="dim">A</text>
+  <text x="100" y="620" class="lab">相位角</text>
+  <rect x="192" y="596" width="134" height="36" rx="2" fill="#fff" stroke="#b9b7ae"/>
+  <text x="316" y="620" text-anchor="end" class="m ed">0.00</text>
+  <text x="332" y="620" class="dim">°</text>
+  <text x="372" y="620" class="lab">频率</text>
+  <rect x="464" y="596" width="116" height="36" rx="2" fill="#fff" stroke="#b9b7ae"/>
+  <text x="570" y="620" text-anchor="end" class="m ed">50.000</text>
+  <text x="588" y="620" class="dim">Hz</text>
+  <rect x="100" y="652" width="132" height="38" rx="3" fill="url(#btn)" stroke="#2f6fb0" stroke-width="2"/>
+  <rect x="103" y="655" width="126" height="32" rx="2" fill="none" stroke="#fff" stroke-opacity=".8"/>
+  <text x="166" y="678" text-anchor="middle" class="bt">下发参数</text>
+  <rect x="248" y="652" width="132" height="38" rx="3" fill="url(#btn)" stroke="#b3b1a8"/>
+  <text x="314" y="678" text-anchor="middle" class="bt">台体关源</text>
+  <rect x="396" y="652" width="132" height="38" rx="3" fill="url(#btn)" stroke="#b3b1a8"/>
+  <text x="462" y="678" text-anchor="middle" class="bt">仿真掉电</text>
+
+  <!-- 左：电能脉冲 -->
+  <rect x="80" y="734" width="560" height="154" rx="3" fill="#faf9f6" stroke="#c8c6bd"/>
+  <rect x="92" y="723" width="122" height="22" fill="#f3f2ee"/>
+  <text x="100" y="740" class="grp">电能脉冲输出</text>
+  <text x="624" y="764" text-anchor="end" class="dim">800 imp/kWh · 最近 8 s</text>
+  <line x1="100" y1="842" x2="624" y2="842" stroke="#e2e0d8"/>
+  <polyline points="100,842 125,842 128,790 133,790 136,842 212,842 215,790 220,790 223,842 300,842 303,790 308,790 311,842 387,842 390,790 395,790 398,842 475,842 478,790 483,790 486,842 562,842 565,790 570,790 573,842 624,842" fill="none" stroke="#944531" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="106" cy="868" r="5" fill="#944531"/>
+  <text x="118" y="874" class="st">正向有功电能 0.6901 kWh · 552 个脉冲</text>
+  <circle cx="470" cy="868" r="5" fill="none" stroke="#8a8d83" stroke-width="1.6"/>
+  <text x="482" y="874" class="st">反向 0</text>
+  <circle cx="556" cy="868" r="5" fill="none" stroke="#8a8d83" stroke-width="1.6"/>
+  <text x="568" y="874" class="st">无功 0</text>
+
+  <!-- 右：运行状态 -->
+  <rect x="664" y="224" width="676" height="186" rx="3" fill="#faf9f6" stroke="#c8c6bd"/>
+  <rect x="676" y="213" width="82" height="22" fill="#f3f2ee"/>
+  <text x="684" y="230" class="grp">运行状态</text>
+  <text x="684" y="262" class="lab">MCU 主任务线程</text>
+  <circle cx="880" cy="256" r="6" fill="#3f9a4b"/>
+  <text x="894" y="262" class="st">运行中</text>
+  <text x="684" y="294" class="lab">SysTick 节拍线程</text>
+  <circle cx="880" cy="288" r="6" fill="#3f9a4b"/>
+  <text x="894" y="294" class="st">运行中 · 1 kHz</text>
+  <text x="684" y="326" class="lab">串口模式</text>
+  <circle cx="880" cy="320" r="8" fill="#fff" stroke="#55584f" stroke-width="1.6"/>
+  <circle cx="880" cy="320" r="4" fill="#2f5375"/>
+  <text x="894" y="326" class="st">PCOM 仿真串口</text>
+  <circle cx="1084" cy="320" r="8" fill="#fff" stroke="#8a8d83" stroke-width="1.6"/>
+  <text x="1098" y="326" class="st">SCOM 真实串口</text>
+  <text x="684" y="358" class="lab">存储仿真</text>
+  <text x="872" y="358" class="m st">EEPROM 64 B · NorFlash 128 KB</text>
+  <text x="684" y="390" class="lab">台体链路</text>
+  <circle cx="880" cy="384" r="6" fill="#3f9a4b"/>
+  <text x="894" y="390" class="m st">UDP 192.168.1.50:8601</text>
+
+  <!-- 右：通信帧与运行日志 -->
+  <rect x="664" y="428" width="676" height="460" rx="3" fill="#faf9f6" stroke="#c8c6bd"/>
+  <rect x="676" y="417" width="160" height="22" fill="#f3f2ee"/>
+  <text x="684" y="434" class="grp">通信帧与运行日志</text>
+  <rect x="680" y="450" width="644" height="32" fill="#e9e8e2"/>
+  <text x="688" y="472" class="th">时间</text>
+  <text x="808" y="472" class="th">类型</text>
+  <text x="872" y="472" text-anchor="middle" class="th">方向</text>
+  <text x="900" y="472" class="th">内容</text>
+  <rect x="680" y="518" width="644" height="36" fill="#d9e7f5"/>
+  <rect x="680" y="590" width="644" height="36" fill="#f4f3ee"/>
+  <rect x="680" y="662" width="644" height="36" fill="#f4f3ee"/>
+  <rect x="680" y="734" width="644" height="36" fill="#f4f3ee"/>
+  <text x="688" y="506" class="m log">00:12:31.204</text>
+  <text x="808" y="506" class="log">UDP</text>
+  <text x="872" y="506" text-anchor="middle" class="log">←</text>
+  <text x="900" y="506" class="m log">台体设置电参 U=220.00V I=5.000A</text>
+  <text x="688" y="542" class="m log">00:12:31.210</text>
+  <text x="808" y="542" class="log">645</text>
+  <text x="872" y="542" text-anchor="middle" class="log">→</text>
+  <text x="900" y="542" class="m log">FE FE FE FE 68 AA AA AA AA 68 13 00 DF 16</text>
+  <text x="688" y="578" class="m log">00:12:31.220</text>
+  <text x="808" y="578" class="log">APP</text>
+  <text x="900" y="578" class="m log">电参计算 P=3.2997kW Q=0.0124kvar</text>
+  <text x="688" y="614" class="m log">00:12:31.500</text>
+  <text x="808" y="614" class="log">IRQ</text>
+  <text x="900" y="614" class="m log">正向有功脉冲 +1（800 imp/kWh）</text>
+  <text x="688" y="650" class="m log">00:12:32.000</text>
+  <text x="808" y="650" class="log">NVM</text>
+  <text x="900" y="650" class="m log">冻结数据写入 NorFlash @0x0200</text>
+  <text x="688" y="686" class="m log">00:12:32.004</text>
+  <text x="808" y="686" class="log">698</text>
+  <text x="872" y="686" text-anchor="middle" class="log">→</text>
+  <text x="900" y="686" class="m log">68 17 00 43 45 00 00 00 00 00 10 00 A1 5F 16</text>
+  <text x="688" y="722" class="m log">00:12:33.000</text>
+  <text x="808" y="722" class="log">TICK</text>
+  <text x="900" y="722" class="m log">SysTick 1000 次 · 任务调度 12 个</text>
+  <text x="688" y="758" class="m log">00:12:33.120</text>
+  <text x="808" y="758" class="log">645</text>
+  <text x="872" y="758" text-anchor="middle" class="log">←</text>
+  <text x="900" y="758" class="m log">台体命令：读取实时电参</text>
+  <text x="688" y="794" class="m log">00:12:33.124</text>
+  <text x="808" y="794" class="log">TEST</text>
+  <text x="900" y="794" class="m log">自动化用例 #128 通过（掉电保护）</text>
+  <line x1="680" y1="818" x2="1324" y2="818" stroke="#dcdad2"/>
+  <text x="688" y="850" class="lab">自动化回归测试</text>
+  <rect x="900" y="836" width="312" height="16" rx="3" fill="#dddcd4"/>
+  <rect x="900" y="836" width="200" height="16" rx="3" fill="#5f9e63"/>
+  <text x="1320" y="850" text-anchor="end" class="m st">128 / 200</text>
+  <text x="688" y="876" class="lab">用例结果</text>
+  <text x="900" y="876" class="st">通过 128 · 失败 0 · 语句覆盖率 91.4%</text>
+
+  <!-- 状态栏 -->
+  <circle cx="88" cy="925" r="5" fill="#3f9a4b"/>
+  <text x="100" y="931" class="st">就绪</text>
+  <line x1="160" y1="912" x2="160" y2="938" stroke="#cfcdc5"/>
+  <text x="176" y="931" class="st">节拍 1000 Hz · 已运行 00:12:33</text>
+  <line x1="560" y1="912" x2="560" y2="938" stroke="#cfcdc5"/>
+  <text x="576" y="931" class="st">应用层代码零修改 · VS2022 仿真工程 / IAR 目标工程</text>
+
+  <!-- 外框描边与角标 -->
+  <rect x="60" y="56" width="1300" height="888" rx="7" fill="none" stroke="#24384c" stroke-opacity=".5"/>
+  <text x="1360" y="980" text-anchor="end" class="tag">界面示意</text>
+</svg>
