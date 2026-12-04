@@ -1,0 +1,380 @@
+@charset "UTF-8";
+
+/* ============================================================
+   求职简历样式 —— 杂志化双栏（共享变量见 style.css）
+   保留 A4 紧凑单栏打印样式
+   ============================================================ */
+
+body.resume-page {
+    background: var(--paper);
+}
+
+/* 简历标题区 */
+.resume-head {
+    padding-block: clamp(30px, 4vw, 52px) clamp(20px, 3vw, 34px);
+}
+
+.resume-head h1 {
+    margin-top: 6px;
+    font: 500 clamp(38px, 4.5vw, 62px)/1.1 var(--serif);
+    letter-spacing: -.04em;
+}
+
+.resume-head h1 span {
+    font: 400 clamp(18px, 2vw, 26px)/1.4 var(--sans);
+    color: var(--muted);
+    letter-spacing: 0;
+}
+
+.resume-hook {
+    margin-top: 10px;
+    color: var(--accent);
+    font-size: 14px;
+    letter-spacing: .02em;
+}
+
+/* 右侧悬浮快捷入口 */
+aside {
+    position: fixed;
+    right: 0;
+    top: 30%;
+    z-index: 5;
+}
+
+aside li {
+    margin-bottom: 8px;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-right: 0;
+    border-radius: 8px 0 0 8px;
+    box-shadow: 0 2px 10px rgba(36, 39, 35, .08);
+}
+
+aside a {
+    display: block;
+    width: 74px;
+    padding: 9px 0 9px 12px;
+    font: 12px/1.4 var(--mono), var(--sans);
+    color: var(--muted);
+}
+
+aside a:hover {
+    color: var(--accent);
+}
+
+@media (max-width: 1279px) {
+    aside { display: none; }
+}
+
+/* ---- 双栏纸张 ---- */
+.resume-sheet {
+    display: flex;
+    align-items: stretch;
+    margin-bottom: clamp(30px, 5vw, 60px);
+    background: #fff;
+    border: 1px solid var(--line);
+    box-shadow: 0 12px 40px rgba(36, 39, 35, .06);
+}
+
+.sidebar {
+    width: 30%;
+    flex-shrink: 0;
+    padding: clamp(24px, 3vw, 40px);
+    background: var(--paper-2);
+    border-right: 1px solid var(--line);
+}
+
+.sidebar .title {
+    padding-bottom: 18px;
+    border-bottom: 2px solid var(--ink);
+}
+
+.sidebar .title h1 {
+    font: 500 30px/1.1 var(--serif);
+    letter-spacing: -.03em;
+}
+
+.sidebar .title h2 {
+    margin-top: 4px;
+    font-size: 13px;
+    color: var(--muted);
+    letter-spacing: .04em;
+}
+
+.side-info li {
+    padding-top: 18px;
+}
+
+.side-info h3 {
+    font: 600 13px/1.5 var(--sans);
+    letter-spacing: .08em;
+    color: var(--accent);
+    margin-bottom: 5px;
+}
+
+.side-info p {
+    font-size: 12.5px;
+    line-height: 1.7;
+    color: var(--muted);
+    margin-bottom: 2px;
+}
+
+.side-info a {
+    color: var(--ink);
+    border-bottom: 1px solid var(--line);
+}
+
+.side-info a:hover { color: var(--accent); }
+
+/* ---- 主栏 ---- */
+.main {
+    flex: 1;
+    min-width: 0;
+    padding: clamp(24px, 3vw, 40px) clamp(24px, 3.5vw, 48px);
+}
+
+.main-info > li {
+    padding-bottom: clamp(22px, 3vw, 34px);
+    margin-bottom: clamp(22px, 3vw, 34px);
+    border-bottom: 1px solid var(--line);
+}
+
+.main-info > li:last-child {
+    border-bottom: 0;
+    margin-bottom: 0;
+}
+
+.main-info h2 {
+    font: 500 clamp(24px, 2.6vw, 34px)/1.2 var(--serif);
+    letter-spacing: -.03em;
+    padding-bottom: 8px;
+    margin-bottom: 16px;
+    border-bottom: 2px solid var(--ink);
+}
+
+/* 教育背景 */
+.edu-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.edu-school {
+    font: 600 15px/1.5 var(--sans);
+    color: var(--ink);
+}
+
+.edu-date,
+.exp em {
+    font: 12px/1.6 var(--mono), var(--sans);
+    color: var(--muted);
+    white-space: nowrap;
+}
+
+.edu-major {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 2px;
+}
+
+.exp-desc {
+    margin-top: 8px;
+    font-size: 13px;
+    line-height: 1.85;
+    color: var(--muted);
+}
+
+.exp-desc strong {
+    color: var(--accent);
+    font-weight: 600;
+}
+
+/* 经历 / 项目 */
+.exp > li {
+    position: relative;
+    padding-left: 22px;
+    margin-top: 18px;
+}
+
+.exp > li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 8px;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--accent);
+}
+
+.exp h3 {
+    font: 600 15px/1.5 var(--sans);
+    color: var(--ink);
+}
+
+.exp h3 span {
+    font-weight: 400;
+    color: var(--muted);
+}
+
+.exp h3 em {
+    float: right;
+    font-style: normal;
+    margin-left: 12px;
+}
+
+.proj-meta {
+    font: 11.5px/1.6 var(--mono), var(--sans);
+    letter-spacing: .02em;
+    color: var(--muted);
+    margin-top: 4px;
+}
+
+.describe {
+    margin-top: 10px;
+}
+
+.describe > li {
+    position: relative;
+    padding-left: 16px;
+    margin-bottom: 5px;
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--muted);
+}
+
+.describe > li::before {
+    content: "";
+    position: absolute;
+    left: 2px;
+    top: 11px;
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: var(--line);
+}
+
+.describe > li p { font-size: 13px; }
+
+.proj-brief {
+    color: var(--ink) !important;
+    background: var(--paper);
+    border-left: 3px solid var(--accent);
+    padding: 8px 12px;
+    margin-bottom: 6px;
+}
+
+.proj-brief strong {
+    color: var(--accent);
+}
+
+.skills > li {
+    font-size: 13px;
+}
+
+/* ============================================================
+   打印 / 导出 PDF：A4 紧凑单栏
+   ============================================================ */
+@media print {
+    @page {
+        size: A4;
+        margin: 11mm 11mm;
+    }
+
+    html, body {
+        background: #fff !important;
+    }
+
+    .masthead,
+    .site-footer,
+    aside,
+    .resume-head,
+    .no-print {
+        display: none !important;
+    }
+
+    .resume-sheet {
+        display: block;
+        width: 100%;
+        margin: 0;
+        border: 0;
+        box-shadow: none;
+    }
+
+    .sidebar {
+        width: 100%;
+        padding: 0 0 8px;
+        background: #fff;
+        border-right: 0;
+        border-bottom: 2px solid var(--ink);
+    }
+
+    .sidebar .title {
+        padding-bottom: 4px;
+    }
+
+    .sidebar .title h1 {
+        display: inline;
+        font-size: 20px;
+        margin-right: 10px;
+    }
+
+    .sidebar .title h2 {
+        display: inline;
+        font-size: 12px;
+    }
+
+    .side-info {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0 3%;
+    }
+
+    .side-info li {
+        width: 31%;
+        padding-top: 5px;
+        break-inside: avoid;
+    }
+
+    .side-info h3 {
+        font-size: 11px;
+        color: var(--ink);
+    }
+
+    .side-info p {
+        font-size: 9.5px;
+        line-height: 1.5;
+    }
+
+    .main {
+        padding: 8px 0 0;
+    }
+
+    .main-info > li {
+        padding-bottom: 8px;
+        margin-bottom: 8px;
+        break-inside: auto;
+    }
+
+    .main-info h2 {
+        font-size: 14px;
+        padding-bottom: 3px;
+        margin-bottom: 7px;
+        break-after: avoid;
+    }
+
+    .edu-row { margin-top: 6px; }
+    .edu-school { font-size: 11px; }
+    .edu-date, .exp em, .proj-meta { font-size: 9px; }
+    .edu-major, .exp-desc, .describe > li, .describe > li p { font-size: 9.5px; line-height: 1.6; }
+    .exp > li { padding-left: 16px; margin-top: 8px; break-inside: avoid; }
+    .exp > li::before { width: 6px; height: 6px; top: 6px; }
+    .exp h3 { font-size: 10.5px; break-after: avoid; }
+    .describe { margin-top: 5px; }
+    .describe > li { padding-left: 12px; margin-bottom: 2px; break-inside: avoid; }
+    .describe > li::before { top: 8px; width: 3px; height: 3px; }
+    .proj-brief { padding: 3px 8px; margin-bottom: 3px; }
+    .skills > li { font-size: 9.5px; }
+}
