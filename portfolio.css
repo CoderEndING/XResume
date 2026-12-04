@@ -29,6 +29,35 @@
     line-height: 1.9;
 }
 
+.intro-copy .intro-role {
+    color: var(--ink);
+    font-weight: 600;
+}
+
+.intro-facts {
+    margin-top: 18px;
+    max-width: 32em;
+}
+
+.intro-facts > div {
+    display: grid;
+    grid-template-columns: 5em 1fr;
+    gap: 12px;
+    padding: 8px 0;
+    border-top: 1px solid var(--line);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.intro-facts dt {
+    color: var(--accent);
+    font-weight: 600;
+}
+
+.intro-facts dd {
+    color: var(--muted);
+}
+
 .intro-links {
     display: flex;
     flex-wrap: wrap;
