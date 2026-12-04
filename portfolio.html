@@ -4,11 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>汪子轩 · 项目作品集</title>
-    <meta name="description" content="汪子轩的项目作品集：嵌入式系统、RT-Thread、RISC-V、调试工具链、仿真平台与无刷电机控制。">
-    <meta name="keywords" content="汪子轩,作品集,嵌入式,RT-Thread,RISC-V,OpenOCD">
+    <title>项目作品集</title>
+    <meta name="description" content="项目作品集：嵌入式系统、RT-Thread、RISC-V、调试工具链、仿真平台与无刷电机控制。">
+    <meta name="keywords" content="作品集,嵌入式,RT-Thread,RISC-V,OpenOCD">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="汪子轩 · 项目作品集">
+    <meta property="og:title" content="项目作品集">
     <meta property="og:description" content="项目、经历、论文与技术写作。">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="portfolio.css">
@@ -18,9 +18,9 @@
 
     <header class="masthead no-print">
         <div class="container header-inner">
-            <a class="brand" href="index.html" aria-label="汪子轩 首页">
+            <a class="brand" href="index.html" aria-label="首页">
                 <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
-                汪子轩
+                嵌入式
             </a>
             <nav class="page-nav" aria-label="主导航">
                 <a href="index.html">首页</a>
@@ -50,7 +50,7 @@
                     </div>
                 </div>
                 <figure class="intro-photo">
-                    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1000&q=80" alt="工程师在实验室调试设备">
+                    <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=1000&q=80" alt="双手在调试电路板">
                     <figcaption><span>在实验室，与硬件较劲</span><span class="tag-inline">FIELD NOTES</span></figcaption>
                 </figure>
             </div>
@@ -63,27 +63,17 @@
                 <span class="tag-inline">01 — 05 / SELECTED WORK</span>
             </div>
 
-            <!-- 主项目：左图右文 -->
-            <article class="exhibit">
-                <figure class="exhibit-figure">
-                    <img src="assets/rtos-ecosystem.svg" alt="RTOS 生态图谱：RT-Thread 与多种 RTOS 兼容生态">
-                    <figcaption class="plate-foot">
-                        <span>物联表操作系统 · RTOS 生态与分层架构示意</span>
-                        <span class="tag-inline">2025 — 至今</span>
-                    </figcaption>
-                </figure>
-                <div class="exhibit-caption">
-                    <p class="project-meta"><span>RISC-V / RT-Thread</span><span>系统内核</span></p>
-                    <h3>物联表扩展模组<br>操作系统</h3>
-                    <p class="project-desc">为国网新一代物联电能表设计专用 RTOS，采用「操作系统 + 应用服务与管理 + APP」分层架构，基于国产 RT-Thread 定制，支持 ARM 与 RISC-V 双平台。完成 RISC-V 双核 BSP、参考 Zephyr 的设备树工具链、跨框架复用的分层驱动，以及双架构动态 APP 加载框架。</p>
-                    <div class="source-links">
-                        <a class="text-link" href="resume.html#proj-rtos">读项目详情 <span aria-hidden="true">→</span></a>
-                    </div>
-                </div>
-            </article>
-
-            <!-- 项目网格 -->
             <div class="project-grid">
+                <article class="project">
+                    <a class="project-image" href="resume.html#proj-rtos">
+                        <img src="assets/rtos-architecture.svg" alt="物联表扩展模组操作系统分层软件架构">
+                    </a>
+                    <p class="project-meta"><span>RISC-V / RT-Thread</span><span>系统内核</span></p>
+                    <h3>物联表扩展模组操作系统</h3>
+                    <p class="project-desc">为国网新一代物联电能表定制专用 RTOS，分层架构，支持 ARM 与 RISC-V 双平台：RISC-V 双核 BSP、设备树工具链、跨框架分层驱动与双架构动态 APP 加载。</p>
+                    <div class="source-links"><a href="resume.html#proj-rtos">查看详情 →</a></div>
+                </article>
+
                 <article class="project">
                     <a class="project-image" href="https://gitee.com/End-ING/eworkbench" target="_blank" rel="noopener">
                         <img src="assets/eworkbench-zone.png" alt="EWorkbench Zone 调试界面：寄存器/调用栈/运行控制">
@@ -91,7 +81,6 @@
                     <p class="project-meta"><span>OpenOCD / GDB</span><span>工具链</span></p>
                     <h3>调试与烧录工作台</h3>
                     <p class="project-desc">以 OpenOCD 为核心，通过 GDB 远程协议与 TCL RPC 统一封装，构建覆盖 ARM 与 RISC-V 的一站式调试、烧录与 RTT 变量监控工作台。</p>
-                    <p class="img-credit">界面截图来自开源项目 <a href="https://gitee.com/End-ING/eworkbench" target="_blank" rel="noopener">EWorkbench ↗</a></p>
                     <div class="source-links"><a href="resume.html#proj-openocd">查看详情 →</a><a href="https://gitee.com/End-ING/eworkbench" target="_blank" rel="noopener">项目仓库 ↗</a></div>
                 </article>
 
@@ -107,23 +96,21 @@
 
                 <article class="project">
                     <a class="project-image" href="resume.html#proj-motor">
-                        <img src="assets/motor-board.webp" alt="CW32 电机驱动板参考图">
+                        <img src="assets/motor-board.webp" alt="CW32 电机驱动板">
                     </a>
                     <p class="project-meta"><span>CW32F030</span><span>电机控制</span></p>
                     <h3>无刷电机控制开发板</h3>
                     <p class="project-desc">自研控制板实现方波有感与无感两种模式，涵盖三相逆变、反电动势单电阻采样，并通过 OLED 展示转速与电压状态。</p>
-                    <p class="img-credit">配图为参考：<a href="https://oshwhub.com/beauty_light/cw32l011-dian-ji-qu-dong" target="_blank" rel="noopener">立创开源 CW32L011 电机驱动板 ↗</a>（非本人作品）</p>
                     <div class="source-links"><a href="resume.html#proj-motor">查看详情 →</a></div>
                 </article>
 
                 <article class="project">
                     <a class="project-image" href="#research">
-                        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=900&q=80" alt="示波器与信号波形示意">
+                        <img src="assets/fpga-chaos.jpg" alt="示波器显示混沌吸引子，连接 FPGA 开发板与 DAC 模块">
                     </a>
                     <p class="project-meta"><span>FPGA / Verilog</span><span>混沌信号</span></p>
                     <h3>基于紫光同创 FPGA 的混沌信号实现</h3>
                     <p class="project-desc">研究生科研项目：将混沌系统微分方程离散化，用 Verilog 实现 Euler / Runge-Kutta 数值迭代与定点数转换，在紫光同创 PGL50H FPGA 上经 DAC 输出，于示波器呈现混沌轨迹。</p>
-                    <p class="img-credit">配图为示意图，非项目实拍。</p>
                     <div class="source-links"><a href="#research">相关研究 →</a></div>
                 </article>
             </div>
@@ -340,7 +327,7 @@
 
     <footer class="site-footer no-print">
         <div class="container footer-inner">
-            <span>© 2026 汪子轩</span>
+            <span>© 2026 · 嵌入式</span>
             <nav aria-label="页脚导航">
                 <a href="index.html">首页</a>
                 <a href="resume.html">简历</a>

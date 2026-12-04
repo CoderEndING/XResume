@@ -85,38 +85,7 @@
     .intro-inner { grid-template-columns: 1fr; gap: 20px; }
 }
 
-/* ---- 主项目 exhibit ---- */
-.exhibit {
-    display: grid;
-    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
-    align-items: center;
-    gap: clamp(28px, 4.5vw, 64px);
-}
-
-.exhibit-figure img {
-    width: 100%;
-    aspect-ratio: 1.58;
-    object-fit: contain;
-    background: var(--paper);
-}
-
-.plate-foot {
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 4px 12px;
-    margin-top: 8px;
-    color: var(--muted);
-    font-size: 12px;
-    line-height: 1.6;
-}
-
-.exhibit-caption h3 {
-    margin: 12px 0 16px;
-    font: 400 clamp(30px, 3.4vw, 46px)/1.15 var(--serif);
-    letter-spacing: -.03em;
-}
-
+/* ---- 项目卡片 ---- */
 .project-desc {
     max-width: 30em;
     color: var(--muted);
@@ -138,10 +107,6 @@
 }
 
 .source-links a:hover { color: var(--accent); }
-
-@media (max-width: 760px) {
-    .exhibit { grid-template-columns: 1fr; gap: 18px; }
-}
 
 /* ---- 项目网格 ---- */
 .project-grid {
@@ -185,17 +150,6 @@
     max-width: 28em;
     font-size: 14px;
     line-height: 1.7;
-}
-
-.img-credit {
-    margin-top: 6px;
-    font: 11px/1.6 var(--mono), var(--sans);
-    color: var(--muted);
-}
-
-.img-credit a {
-    color: var(--accent);
-    border-bottom: 1px solid currentColor;
 }
 
 @media (max-width: 760px) {
