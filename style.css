@@ -287,31 +287,19 @@ ul {
     padding-block: clamp(48px, 6vw, 84px);
 }
 
-.hero-role {
-    font: 500 14px/1.6 var(--sans);
-    letter-spacing: .1em;
-}
-
-.hero-role span {
-    opacity: .55;
-    padding-inline: .25em;
-}
-
 .hero-name {
-    margin: .16em 0 0 -.045em;
-    font: 500 clamp(64px, 8.4vw, 124px)/1.02 var(--serif);
+    margin: .1em 0 0 -.045em;
+    font: 500 clamp(56px, 7.2vw, 104px)/1.05 var(--serif);
     letter-spacing: -.055em;
 }
 
-.hero-signature {
-    font: italic 400 clamp(30px, 3.6vw, 54px)/1 var(--serif);
-    letter-spacing: -.02em;
+.home-hero .eyebrow {
     color: #e7c9b8;
-    margin-top: .1em;
+    margin-bottom: 14px;
 }
 
 .hero-intro {
-    max-width: 30em;
+    max-width: 34em;
     margin-top: clamp(22px, 3vw, 38px);
     color: #dbe4e6;
     font-size: clamp(15px, 1.1vw, 17px);

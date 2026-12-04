@@ -88,15 +88,16 @@
 /* ---- 主项目 exhibit ---- */
 .exhibit {
     display: grid;
-    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
     align-items: center;
-    gap: clamp(28px, 5vw, 72px);
+    gap: clamp(28px, 4.5vw, 64px);
 }
 
 .exhibit-figure img {
     width: 100%;
-    aspect-ratio: 1.6;
-    object-fit: cover;
+    aspect-ratio: 1.58;
+    object-fit: contain;
+    background: var(--paper);
 }
 
 .plate-foot {
@@ -111,9 +112,9 @@
 }
 
 .exhibit-caption h3 {
-    margin: 14px 0 18px;
-    font: 400 clamp(40px, 5vw, 72px)/1 var(--serif);
-    letter-spacing: -.033em;
+    margin: 12px 0 16px;
+    font: 400 clamp(30px, 3.4vw, 46px)/1.15 var(--serif);
+    letter-spacing: -.03em;
 }
 
 .project-desc {
