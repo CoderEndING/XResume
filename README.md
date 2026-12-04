@@ -38,7 +38,19 @@
 - 作品集项目/论文：编辑 `portfolio.html`。论文目前是**截图占位 + 完整信息字段**（作者/期刊/年份/DOI 待补充），填入真实信息并把占位 `<div class="shot-placeholder">` 换成 `<img>` 即可。
 - 主题色：编辑 `style.css` 顶部 `:root` 变量，三页同步生效。
 
+## 论文
+
+作品集页的 5 篇论文通过 Crossref / OpenAlex 按作者 **Zixuan Wang**（西安邮电大学，与 Pengfei Ding、Ke Li 合作）核实，均为混沌系统 + 图像加密方向的 SCI 期刊论文，已填真实题目、作者、期刊卷期与 DOI 直链，按年份排列：
+
+1. Generation multi-scroll chaotic attractors… — Physica Scripta 99(4), 2024 — `10.1088/1402-4896/ad2b3f`
+2. Design and analysis of image encryption based on memristor chaotic systems… — Physica Scripta 99(7), 2024 — `10.1088/1402-4896/ad56cf`
+3. A novel chaotic system with 2-D grid multi-scroll… — Analog Integr. Circuits 123(1), 2025 — `10.1007/s10470-025-02345-9`
+4. Construction of memristor chaotic system without equilibrium point… — J. Supercomputing 81(15), 2025 — `10.1007/s11227-025-07890-8`
+5. Analysis of chaotic system with multi-scroll attractors generated in two directions… — Physica Scripta 100(11), 2025 — `10.1088/1402-4896/ae1e3d`
+
+> 注：OpenAlex 按姓名匹配会混入同名研究者，以上 5 篇均经过 DOI 与作者组合交叉核实。请在手机上核对署名无误。论文首页截图目前为占位框（SCI 全文多需订阅），可自行补图。
+
 ## 待补充
 
-- 3 篇 SCI 论文的题目、期刊、作者、年份、DOI 与首页截图。
 - 如有项目开源仓库 / 演示视频，可在作品卡片 `.source-links` 增加外链。
+- 论文首页截图（可选）。

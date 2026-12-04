@@ -207,6 +207,14 @@
 }
 
 /* ---- 论文与技术写作 ---- */
+.research-intro {
+    max-width: 44em;
+    margin: -8px 0 clamp(24px, 3vw, 36px);
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.85;
+}
+
 .paper-list {
     display: grid;
     gap: clamp(28px, 4vw, 48px);
@@ -283,6 +291,20 @@
 }
 
 .paper-facts dd {
+    color: var(--ink);
+}
+
+.paper-facts dd strong {
+    font-weight: 600;
+}
+
+.paper-facts dd a {
+    color: var(--accent);
+    border-bottom: 1px solid currentColor;
+    word-break: break-all;
+}
+
+.paper-facts dd a:hover {
     color: var(--ink);
 }
 
