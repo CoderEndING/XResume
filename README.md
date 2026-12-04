@@ -8,7 +8,8 @@
 |---|---|---|
 | `index.html` | 聚合首页 | 照片驱动的门户，导航进入「简历」与「作品集」。访问 `XResume/` 默认看到此页。 |
 | `resume.html` | 求职简历 | 统一设计语言的双栏简历，含项目锚点与技术脉络。适合投递 HR，可导出 PDF。 |
-| `portfolio.html` | 项目作品集 | 图片项目网格、经历时间轴、论文截图位与完整信息栏、联系区。 |
+| `portfolio.html` | 项目作品集 | 图片项目网格、经历时间轴、论文期刊页截图与完整信息栏、联系区。 |
+| `assets/` | 论文截图 | `paper-01~05.png`：从各论文 DOI 期刊页截取的标题信息区（含署名/卷期/DOI）。 |
 | `style.css` | 共享设计系统 | 设计变量、衬线字体、masthead、页脚、通用组件、首页样式。 |
 | `resume.css` | 简历样式 | 杂志化双栏布局 + `@media print` A4 紧凑单栏导出样式。 |
 | `portfolio.css` | 作品集样式 | 图片项目网格、时间轴、论文列表、联系区。 |
@@ -35,7 +36,7 @@
 ## 修改内容
 
 - 简历文字：编辑 `resume.html`。
-- 作品集项目/论文：编辑 `portfolio.html`。论文目前是**截图占位 + 完整信息字段**（作者/期刊/年份/DOI 待补充），填入真实信息并把占位 `<div class="shot-placeholder">` 换成 `<img>` 即可。
+- 作品集项目/论文：编辑 `portfolio.html`。论文配图在 `assets/paper-01~05.png`，可直接替换为更清晰的正式截图。
 - 主题色：编辑 `style.css` 顶部 `:root` 变量，三页同步生效。
 
 ## 论文
@@ -48,9 +49,9 @@
 4. Construction of memristor chaotic system without equilibrium point… — J. Supercomputing 81(15), 2025 — `10.1007/s11227-025-07890-8`
 5. Analysis of chaotic system with multi-scroll attractors generated in two directions… — Physica Scripta 100(11), 2025 — `10.1088/1402-4896/ae1e3d`
 
-> 注：OpenAlex 按姓名匹配会混入同名研究者，以上 5 篇均经过 DOI 与作者组合交叉核实。请在手机上核对署名无误。论文首页截图目前为占位框（SCI 全文多需订阅），可自行补图。
+> 注：OpenAlex 按姓名匹配会混入同名研究者，以上 5 篇均经过 DOI 与作者组合交叉核实。请在手机上核对署名无误。论文配图是从各论文 DOI 期刊页（IOPscience / Springer）截取的标题信息区，存于 `assets/`。SCI 全文多需订阅，故未截取正文首页。
 
 ## 待补充
 
 - 如有项目开源仓库 / 演示视频，可在作品卡片 `.source-links` 增加外链。
-- 论文首页截图（可选）。
+- 如需正式论文 PDF 首页截图，可自行替换 `assets/` 中的图片。
