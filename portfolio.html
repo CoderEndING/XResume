@@ -35,10 +35,8 @@
         <section class="pf-intro">
             <div class="container intro-inner">
                 <div class="intro-copy">
-                    <p class="eyebrow">Portfolio / 作品集</p>
-                    <h1>我做的东西，<br>和我怎么做的。</h1>
                     <p class="intro-role">专注国产芯片应用与生态建设的嵌入式开发者。</p>
-                    <p>工作覆盖 MCU 外设驱动开发、RTOS 移植、物联网系统实现与算法研究。下面是我的项目、经历与论文。</p>
+                    <p>工作覆盖 MCU 外设驱动开发、RTOS 移植、物联网系统实现与算法研究。</p>
                     <dl class="intro-facts">
                         <div><dt>研究方向</dt><dd>嵌入式系统开发、混沌系统、图像加密算法</dd></div>
                         <div><dt>技术栈</dt><dd>C/C++、MATLAB、Python、Cortex-M、RISC-V MCU</dd></div>
@@ -63,10 +61,10 @@
                 <span class="tag-inline">01 — 05 / SELECTED WORK</span>
             </div>
 
-            <div class="project-grid">
+            <div class="project-list">
                 <article class="project">
                     <a class="project-image" href="resume.html#proj-rtos">
-                        <img src="assets/rtos-architecture.svg" alt="物联表扩展模组操作系统分层软件架构">
+                        <img class="fit-contain" src="assets/rtos-arch.jpg" alt="物联表扩展模组操作系统架构图：用户态应用、系统调用、内核态与硬件">
                     </a>
                     <p class="project-meta"><span>RISC-V / RT-Thread</span><span>系统内核</span></p>
                     <h3>物联表扩展模组操作系统</h3>
@@ -116,43 +114,38 @@
             </div>
         </section>
 
-        <!-- ============ 经历时间轴 ============ -->
-        <section class="section">
+        <!-- ============ 开源社区 ============ -->
+        <section class="section" id="community">
             <div class="container">
                 <div class="section-head">
-                    <h2>经历时间轴</h2>
-                    <span class="tag-inline">TIMELINE</span>
+                    <h2>开源社区</h2>
+                    <span class="tag-inline">XCET · OPEN SOURCE</span>
                 </div>
-                <div class="history-grid">
-                    <div>
-                        <h3 class="history-title">工作</h3>
-                        <ul class="history-list">
-                            <li>
-                                <div class="dates">2025.07 — 至今</div>
-                                <div><h4>深圳市锐能微科技 · 嵌入式/技术支持工程师</h4><p>电表 MCU 芯片（ARM/RISC-V）嵌入式开发与测试；国网物联表扩展模组操作系统研发；搭建单元测试框架与上位机工具。</p></div>
-                            </li>
-                            <li>
-                                <div class="dates">2025.01 — 2025.04</div>
-                                <div><h4>安徽华明航空电子 · 嵌入式软件工程师（实习）</h4><p>航空自动驾驶仪表测试；基于 ARM Cortex-M 完成飞行控制模块软件开发与硬件调试。</p></div>
-                            </li>
-                        </ul>
+                <div class="community">
+                    <div class="community-intro">
+                        <p class="community-name">XCET <span>嵌入式国产芯片开发交流平台</span></p>
+                        <p>聚焦嵌入式系统前沿技术研发与国产芯片嵌入式解决方案，通过开源协作与技术共享，推动嵌入式技术普惠化，覆盖 MCU 驱动、RTOS、电机控制、数字电源与物联网方案。</p>
+                        <div class="source-links">
+                            <a href="https://gitee.com/xcet" target="_blank" rel="noopener">gitee.com/xcet ↗</a>
+                        </div>
                     </div>
-                    <div>
-                        <h3 class="history-title">教育与荣誉</h3>
-                        <ul class="history-list">
-                            <li>
-                                <div class="dates">2022 — 2025</div>
-                                <div><h4>西安邮电大学 · 电子信息硕士</h4><p>研究混沌电路与图像信息安全，发表 3 篇 SCI 论文。</p></div>
-                            </li>
-                            <li>
-                                <div class="dates">2018 — 2022</div>
-                                <div><h4>蚌埠学院 · 电子信息工程本科</h4><p>电子协会与竞赛负责人，组织电子设计竞赛培训并多次获奖。</p></div>
-                            </li>
-                            <li>
-                                <div class="dates">2020 / 2022</div>
-                                <div><h4>竞赛与荣誉</h4><p>省机器人大赛一等奖、全国智能车竞赛全国三等奖、省物联网创新大赛二等奖、全国研究生数学建模竞赛三等奖。</p></div>
-                            </li>
-                        </ul>
+                    <div class="community-repos">
+                        <div>
+                            <h3>国产 MCU 开发板模板</h3>
+                            <p>APM32 / AT32 / CW32 / GD32 / MM32 / ACM32 / STM32 / GS32-RISC-V / HPM5E / 极海 G32</p>
+                        </div>
+                        <div>
+                            <h3>RTOS 与系统框架</h3>
+                            <p>EventOS / Basic-OS / mkrtos-lite / ZeusOS / OSAL / Zorb-Framework</p>
+                        </div>
+                        <div>
+                            <h3>电机与数字电源</h3>
+                            <p>BLDC-FOC 参考方案 / GD32-MCFOC / 数字电源参考解决方案</p>
+                        </div>
+                        <div>
+                            <h3>工具、组件与行业方案</h3>
+                            <p>EWorkbench / DAPLINK 调试器 / PetiteDrv / BearPi IoT 多系统适配 / RN8302 三相电表</p>
+                        </div>
                     </div>
                 </div>
             </div>

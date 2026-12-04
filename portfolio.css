@@ -16,11 +16,6 @@
     gap: clamp(28px, 6vw, 80px);
 }
 
-.intro-copy h1 {
-    margin: 12px 0 18px;
-    font: 500 clamp(38px, 4.6vw, 68px)/1.1 var(--serif);
-    letter-spacing: -.04em;
-}
 
 .intro-copy > p {
     max-width: 28em;
@@ -31,7 +26,9 @@
 
 .intro-copy .intro-role {
     color: var(--ink);
-    font-weight: 600;
+    font: 500 clamp(28px, 3vw, 42px)/1.35 var(--serif);
+    letter-spacing: -.03em;
+    margin-bottom: 10px;
 }
 
 .intro-facts {
@@ -108,52 +105,82 @@
 
 .source-links a:hover { color: var(--accent); }
 
-/* ---- 项目网格 ---- */
-.project-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: clamp(20px, 3vw, 40px);
-    margin-top: clamp(32px, 4.5vw, 56px);
-    padding-top: clamp(24px, 3vw, 40px);
+/* ---- 项目列表（论文式左右横排） ---- */
+.project-list {
     border-top: 1px solid var(--line);
 }
 
+.project {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+    column-gap: clamp(22px, 3.5vw, 48px);
+    align-items: start;
+    padding: clamp(22px, 3vw, 36px) 0;
+    border-bottom: 1px solid var(--line);
+}
+
 .project-image {
+    grid-column: 1;
+    grid-row: 1 / 6;
     display: block;
     overflow: hidden;
 }
 
 .project-image img {
     width: 100%;
-    aspect-ratio: 1.9;
+    aspect-ratio: 1.42;
     object-fit: cover;
-    filter: saturate(.85);
+    filter: saturate(.9);
     transition: filter .3s ease, transform .35s ease;
+}
+
+.project-image img.fit-contain {
+    object-fit: contain;
+    background: #fff;
 }
 
 .project:hover .project-image img {
     filter: saturate(1.05);
-    transform: scale(1.03);
 }
 
 .project .project-meta {
-    margin-top: 12px;
+    grid-column: 2;
 }
 
 .project h3 {
-    margin: 6px 0 8px;
-    font: 400 clamp(24px, 2.4vw, 34px)/1.15 var(--serif);
+    grid-column: 2;
+    margin: 8px 0 10px;
+    font: 400 clamp(24px, 2.6vw, 34px)/1.2 var(--serif);
     letter-spacing: -.02em;
 }
 
 .project h3 + .project-desc {
-    max-width: 28em;
+    grid-column: 2;
+    max-width: 30em;
     font-size: 14px;
-    line-height: 1.7;
+    line-height: 1.8;
 }
 
-@media (max-width: 760px) {
-    .project-grid { grid-template-columns: 1fr; gap: 28px; }
+.project .source-links {
+    grid-column: 2;
+    margin-top: 12px;
+}
+
+@media (max-width: 700px) {
+    .project {
+        grid-template-columns: 1fr;
+    }
+    .project-image {
+        grid-column: 1;
+        grid-row: auto;
+        margin-bottom: 14px;
+    }
+    .project .project-meta,
+    .project h3,
+    .project h3 + .project-desc,
+    .project .source-links {
+        grid-column: 1;
+    }
 }
 
 /* ---- 经历时间轴 ---- */
@@ -247,6 +274,57 @@
     .award-list strong {
         grid-column: 2;
     }
+}
+
+/* ---- 开源社区 ---- */
+.community {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    gap: clamp(28px, 6vw, 72px);
+    align-items: start;
+}
+
+.community-name {
+    font: 500 clamp(24px, 2.4vw, 32px)/1.3 var(--serif);
+    color: var(--ink);
+}
+
+.community-name span {
+    display: inline-block;
+    margin-left: 10px;
+    font: 400 13px/1.6 var(--sans);
+    color: var(--muted);
+    letter-spacing: 0;
+}
+
+.community-intro > p {
+    max-width: 34em;
+    margin-top: 10px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+.community-repos > div {
+    padding: 12px 0;
+    border-top: 1px solid var(--line);
+}
+
+.community-repos h3 {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--ink);
+}
+
+.community-repos p {
+    margin-top: 3px;
+    color: var(--muted);
+    font-size: 13.5px;
+    line-height: 1.8;
+}
+
+@media (max-width: 760px) {
+    .community { grid-template-columns: 1fr; gap: 20px; }
 }
 
 /* ---- 论文与技术写作 ---- */
