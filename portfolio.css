@@ -157,6 +157,17 @@
     line-height: 1.7;
 }
 
+.img-credit {
+    margin-top: 6px;
+    font: 11px/1.6 var(--mono), var(--sans);
+    color: var(--muted);
+}
+
+.img-credit a {
+    color: var(--accent);
+    border-bottom: 1px solid currentColor;
+}
+
 @media (max-width: 760px) {
     .project-grid { grid-template-columns: 1fr; gap: 28px; }
 }
@@ -204,6 +215,54 @@
 @media (max-width: 760px) {
     .history-grid { grid-template-columns: 1fr; gap: 28px; }
     .history-list li { grid-template-columns: 1fr; gap: 2px; }
+}
+
+/* ---- 竞赛荣誉 ---- */
+.award-list {
+    border-top: 1px solid var(--line);
+}
+
+.award-list li {
+    display: grid;
+    grid-template-columns: 5ch minmax(0, 1fr) max-content;
+    gap: clamp(12px, 2vw, 30px);
+    align-items: baseline;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.award-list time {
+    color: var(--muted);
+    font: 12px/1.7 var(--mono), var(--sans);
+}
+
+.award-list h3 {
+    font-size: 16px;
+    font-weight: 580;
+    line-height: 1.55;
+}
+
+.award-list p {
+    margin-top: 3px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.award-list strong {
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+@media (max-width: 560px) {
+    .award-list li {
+        grid-template-columns: 5ch minmax(0, 1fr);
+        gap: 8px;
+    }
+    .award-list strong {
+        grid-column: 2;
+    }
 }
 
 /* ---- 论文与技术写作 ---- */

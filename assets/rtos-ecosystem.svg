@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="Georgia, 'Songti SC', serif">
+  <rect width="1200" height="640" fill="#f7f5f0"/>
+
+  <!-- 顶部细线 -->
+  <line x1="56" y1="62" x2="1144" y2="62" stroke="#d8d5cc" stroke-width="1"/>
+  <text x="56" y="50" font-family="ui-monospace, Consolas, monospace" font-size="14" letter-spacing="2" fill="#944531">RTOS / ECOSYSTEM</text>
+  <text x="1144" y="50" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="13" fill="#555a53">分层架构 · 双平台</text>
+
+  <!-- 主标题 -->
+  <text x="56" y="150" font-size="58" fill="#242723">多种 RTOS，</text>
+  <text x="56" y="216" font-size="58" fill="#242723">一套抽象。</text>
+
+  <!-- 中心主角 RT-Thread -->
+  <rect x="56" y="272" width="470" height="300" fill="#242723"/>
+  <text x="82" y="322" font-family="ui-monospace, Consolas, monospace" font-size="13" letter-spacing="2" fill="#b9bfb5">CORE / 本项目采用</text>
+  <text x="82" y="392" font-size="62" fill="#f7f5f0">RT-Thread</text>
+  <line x1="82" y1="418" x2="500" y2="418" stroke="#595b54" stroke-width="1"/>
+  <text x="82" y="452" font-size="20" fill="#e7c9b8">内核移植 · BSP · 设备树</text>
+  <text x="82" y="486" font-size="20" fill="#d4d4ca">动态 APP 加载 · 组件移植</text>
+  <text x="82" y="534" font-family="ui-monospace, Consolas, monospace" font-size="13" fill="#9aa097">ARM Cortex-M/A/R  +  RISC-V</text>
+
+  <!-- 其他 RTOS 生态 -->
+  <text x="580" y="300" font-family="ui-monospace, Consolas, monospace" font-size="13" letter-spacing="2" fill="#555a53">兼容 / 参考生态</text>
+  <line x1="580" y1="314" x2="1144" y2="314" stroke="#d8d5cc" stroke-width="1"/>
+
+  <g font-size="30" fill="#555a53">
+    <text x="580" y="364">FreeRTOS</text>
+    <text x="880" y="364">Zephyr</text>
+    <text x="580" y="418">OneOS</text>
+    <text x="880" y="418">RTEMS</text>
+    <text x="580" y="472">ThreadX</text>
+    <text x="880" y="472">μC/OS</text>
+    <text x="580" y="526">AliOS Things</text>
+    <text x="880" y="526">NuttX</text>
+  </g>
+
+  <!-- 右侧说明 -->
+  <line x1="560" y1="272" x2="560" y2="572" stroke="#e2dfd6" stroke-width="1"/>
+  <text x="580" y="578" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#888b85">设备树跨 RT-Thread / Zephyr / 裸机复用</text>
+
+  <!-- 底部细线 -->
+  <line x1="56" y1="608" x2="1144" y2="608" stroke="#d8d5cc" stroke-width="1"/>
+</svg>

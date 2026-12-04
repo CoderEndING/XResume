@@ -54,15 +54,15 @@
         <section class="section container" id="projects">
             <div class="section-head">
                 <h2>项目作品</h2>
-                <span class="tag-inline">01 — 04 / SELECTED WORK</span>
+                <span class="tag-inline">01 — 05 / SELECTED WORK</span>
             </div>
 
             <!-- 主项目：左图右文 -->
             <article class="exhibit">
                 <figure class="exhibit-figure">
-                    <img src="https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?w=1200&q=80" alt="芯片与电路板特写">
+                    <img src="assets/rtos-ecosystem.svg" alt="RTOS 生态图谱：RT-Thread 与多种 RTOS 兼容生态">
                     <figcaption class="plate-foot">
-                        <span>国网物联表扩展模组 · 分层 RTOS 架构示意</span>
+                        <span>物联表操作系统 · RTOS 生态与分层架构示意</span>
                         <span class="tag-inline">2025 — 至今</span>
                     </figcaption>
                 </figure>
@@ -79,13 +79,14 @@
             <!-- 项目网格 -->
             <div class="project-grid">
                 <article class="project">
-                    <a class="project-image" href="resume.html#proj-openocd">
-                        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=900&q=80" alt="芯片电路特写">
+                    <a class="project-image" href="https://gitee.com/End-ING/eworkbench" target="_blank" rel="noopener">
+                        <img src="assets/eworkbench-zone.png" alt="EWorkbench Zone 调试界面：寄存器/调用栈/运行控制">
                     </a>
                     <p class="project-meta"><span>OpenOCD / GDB</span><span>工具链</span></p>
                     <h3>调试与烧录工作台</h3>
                     <p class="project-desc">以 OpenOCD 为核心，通过 GDB 远程协议与 TCL RPC 统一封装，构建覆盖 ARM 与 RISC-V 的一站式调试、烧录与 RTT 变量监控工作台。</p>
-                    <div class="source-links"><a href="resume.html#proj-openocd">查看详情 →</a></div>
+                    <p class="img-credit">界面截图来自开源项目 <a href="https://gitee.com/End-ING/eworkbench" target="_blank" rel="noopener">EWorkbench ↗</a></p>
+                    <div class="source-links"><a href="resume.html#proj-openocd">查看详情 →</a><a href="https://gitee.com/End-ING/eworkbench" target="_blank" rel="noopener">项目仓库 ↗</a></div>
                 </article>
 
                 <article class="project">
@@ -100,12 +101,24 @@
 
                 <article class="project">
                     <a class="project-image" href="resume.html#proj-motor">
-                        <img src="https://images.unsplash.com/photo-1516110833967-0b5716ca1387?w=900&q=80" alt="工业机械与自动化设备">
+                        <img src="assets/motor-board.webp" alt="CW32 电机驱动板参考图">
                     </a>
                     <p class="project-meta"><span>CW32F030</span><span>电机控制</span></p>
                     <h3>无刷电机控制开发板</h3>
                     <p class="project-desc">自研控制板实现方波有感与无感两种模式，涵盖三相逆变、反电动势单电阻采样，并通过 OLED 展示转速与电压状态。</p>
+                    <p class="img-credit">配图为参考：<a href="https://oshwhub.com/beauty_light/cw32l011-dian-ji-qu-dong" target="_blank" rel="noopener">立创开源 CW32L011 电机驱动板 ↗</a>（非本人作品）</p>
                     <div class="source-links"><a href="resume.html#proj-motor">查看详情 →</a></div>
+                </article>
+
+                <article class="project">
+                    <a class="project-image" href="#research">
+                        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=900&q=80" alt="示波器与信号波形示意">
+                    </a>
+                    <p class="project-meta"><span>FPGA / Verilog</span><span>混沌信号</span></p>
+                    <h3>基于紫光同创 FPGA 的混沌信号实现</h3>
+                    <p class="project-desc">研究生科研项目：将混沌系统微分方程离散化，用 Verilog 实现 Euler / Runge-Kutta 数值迭代与定点数转换，在紫光同创 PGL50H FPGA 上经 DAC 输出，于示波器呈现混沌轨迹。</p>
+                    <p class="img-credit">配图为示意图，非项目实拍。</p>
+                    <div class="source-links"><a href="#research">相关研究 →</a></div>
                 </article>
             </div>
         </section>
@@ -152,8 +165,52 @@
             </div>
         </section>
 
+        <!-- ============ 竞赛荣誉 ============ -->
+        <section class="section honors">
+            <div class="container">
+                <div class="section-head">
+                    <h2>竞赛荣誉</h2>
+                    <span class="tag-inline">HONORS · AWARDS</span>
+                </div>
+                <ul class="award-list">
+                    <li>
+                        <time>2022</time>
+                        <div>
+                            <h3>第十九届中国研究生数学建模竞赛 · 全国三等奖</h3>
+                            <p>研究生阶段参与，全国性学术竞赛。</p>
+                        </div>
+                        <strong>国家级</strong>
+                    </li>
+                    <li>
+                        <time>2020</time>
+                        <div>
+                            <h3>安徽省机器人大赛 单片机与嵌入式系统竞赛 · 一等奖</h3>
+                            <p>省级嵌入式系统竞赛。</p>
+                        </div>
+                        <strong>省级一等奖</strong>
+                    </li>
+                    <li>
+                        <time>2020</time>
+                        <div>
+                            <h3>安徽省高校物联网应用创新大赛 技能赛 · 二等奖</h3>
+                            <p>省级物联网应用创新竞赛。</p>
+                        </div>
+                        <strong>省级二等奖</strong>
+                    </li>
+                    <li>
+                        <time>2020</time>
+                        <div>
+                            <h3>第十五届全国大学生智能车竞赛 创意组 · 三等奖</h3>
+                            <p>全国大学生智能车竞赛创意组。</p>
+                        </div>
+                        <strong>国家级</strong>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
         <!-- ============ 论文与技术写作 ============ -->
-        <section class="section">
+        <section class="section" id="research">
             <div class="container">
                 <div class="section-head">
                     <h2>论文与技术写作</h2>
